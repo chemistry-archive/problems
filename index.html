@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>化学問題データベース</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>化学問題データベース</h1>
+      <p class="lead">自作の化学問題をPDFで公開しています。分野で絞り込んで、問題を開いてください。</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="絞り込みと表示設定">
+      <div class="control-group">
+        <span class="control-label" id="field-label">分野</span>
+        <div class="chips" id="field-filter" role="group" aria-labelledby="field-label"></div>
+      </div>
+      <div class="control-group">
+        <span class="control-label" id="mode-label">PDFの開き方</span>
+        <div class="chips" id="open-mode" role="group" aria-labelledby="mode-label"></div>
+      </div>
+    </section>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <ul class="list" id="list"></ul>
+    <p class="empty" id="empty" hidden>この分野の問題はまだ登録されていません。</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">化学問題データベース</div>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar">
+      <strong id="viewer-title"></strong>
+      <span class="viewer-actions">
+        <a id="viewer-newtab" href="#" target="_blank" rel="noopener">新しいタブで開く</a>
+        <button type="button" id="viewer-close">閉じる</button>
+      </span>
+    </div>
+    <iframe id="viewer-frame" title="PDF表示"></iframe>
+  </dialog>
+
+  <script src="problems.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
