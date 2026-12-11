@@ -26,5 +26,12 @@ window.PROBLEMS = [
     difficulty: 4,
     problemPdf: "prodrug.pdf",
     answerPdf: null
+  },
+  {
+    title:"結晶格子",
+    field:"理論",
+    difficulty: 2,
+    problemPdf:"crystal-lattice.pdf",
+    answerPdf:null
   }
 ];
