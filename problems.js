@@ -33,5 +33,12 @@ window.PROBLEMS = [
     difficulty: 2,
     problemPdf: "crystal-lattice.pdf",
     answerPdf: null
+  },
+  {
+    title: "麻酔薬の構造決定",
+    field: "有機",
+    difficulty: 3,
+    problemPdf: "procaine.pdf",
+    answerPdf: null
   }
 ];
