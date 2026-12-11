@@ -48,4 +48,11 @@ window.PROBLEMS = [
     problemPdf: "Pantothenic-acid.pdf",
     answerPdf: "Pantothenic-acid_answer.pdf"
   },
+  {
+    title: "エンケファリンの配列決定",
+    field: "高分子",
+    difficulty: 4,
+    problemPdf: "enkephalin.pdf",
+    answerPdf: null
+  },
 ];
