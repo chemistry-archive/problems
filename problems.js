@@ -40,5 +40,12 @@ window.PROBLEMS = [
     difficulty: 3,
     problemPdf: "procaine.pdf",
     answerPdf: null
-  }
+  },
+   {
+    title: "ビタミンB5の構造決定",
+    field: "有機",
+    difficulty: 4,
+    problemPdf: "Pantothenic-acid.pdf",
+    answerPdf: null
+  },
 ];
