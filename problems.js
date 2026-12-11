@@ -55,4 +55,11 @@ window.PROBLEMS = [
     problemPdf: "enkephalin.pdf",
     answerPdf: null
   },
+  {
+    title: "デルモルフィンの配列決定",
+    field: "高分子",
+    difficulty: 4,
+    problemPdf: "dermorphin.pdf",
+    answerPdf: null
+  },
 ];
