@@ -46,6 +46,6 @@ window.PROBLEMS = [
     field: "有機",
     difficulty: 4,
     problemPdf: "Pantothenic-acid.pdf",
-    answerPdf: null
+    answerPdf: "Pantothenic-acid_answer.pdf"
   },
 ];
