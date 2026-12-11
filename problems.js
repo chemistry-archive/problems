@@ -28,10 +28,10 @@ window.PROBLEMS = [
     answerPdf: null
   },
   {
-    title:"結晶格子",
-    field:"理論",
+    title: "結晶格子と密度",
+    field: "理論",
     difficulty: 2,
-    problemPdf:"crystal-lattice.pdf",
-    answerPdf:null
+    problemPdf: "crystal-density.pdf",
+    answerPdf: null
   }
 ];
